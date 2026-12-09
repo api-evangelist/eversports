@@ -88,12 +88,19 @@ Model Context Protocol servers that expose the API to agents.
 
 - [eversports-mcp.yml](https://apis.io/servers/eversports/eversports-mcp-yml/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Eversports Authentication](https://apis.io/security/eversports/eversports-authentication/)
 - [Eversports Domain Security](https://apis.io/security/eversports/eversports-domain-security/)
+- [Eversports Vulnerability Disclosure](https://apis.io/security/eversports/eversports-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Eversports Plans Pricing](https://apis.io/plans/eversports/eversports-plans-pricing/)
 
 ## Where to find this API
 
@@ -104,24 +111,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.eversportsmanager.com/pricing)
 - [Sign up](https://www.eversportsmanager.com/demo)
 - [Support](https://helpcenter.eversportsmanager.com/)
+- [Security](https://www.eversports.at/h/security)
 - [Terms of service](https://www.eversportsmanager.com/gtc)
 - [Privacy policy](https://www.eversportsmanager.com/privacy-policy)
 - [GitHub](https://github.com/eversport)
+- [Status](https://status.eversports.com/)
 
 ## API Evangelist rating
 
-**Kin Score 36.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 35.1 |
+| Contract quality | 40.2 |
 | Contract governance | 4.5 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 44.6 |
-| Access clarity | 44.7 |
+| Access clarity | 48.9 |
 
-**Agent readiness 17.1** — agent-aware
+**Agent readiness 16.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -144,8 +153,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/eversports/](https://apis.io/providers/eversports/).
 
