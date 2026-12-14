@@ -111,6 +111,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.eversportsmanager.com/pricing)
 - [Sign up](https://www.eversportsmanager.com/demo)
 - [Support](https://helpcenter.eversportsmanager.com/)
+- [Blog](https://blog.eversports.com/)
 - [Security](https://www.eversports.at/h/security)
 - [Terms of service](https://www.eversportsmanager.com/gtc)
 - [Privacy policy](https://www.eversportsmanager.com/privacy-policy)
